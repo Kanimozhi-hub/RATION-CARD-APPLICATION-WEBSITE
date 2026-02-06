@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RATION CARD APPLICATION</title>
+    <link rel="stylesheet" href="css/ration.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Dokdo&family=Inika:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Italiana&family=Itim&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Momo+Signature&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Satisfy&family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="nav-logo">
+            <a href="index.html">G-E-P<span class="logospan">ORTAL</span></a>
+        </div>
+        <div class="navbar">
+            <ul>
+                <li><a href="index.html" class="nav-item">Home</a></li>
+                <li><a href="about.html" class="nav-item">About</a></li>
+                <li><a href="contact.html" class="nav-item">Contact</a></li>
+
+                <a href="login.html" class="navlogin">Login</a>
+
+            </ul>
+        </div>
+    </header>
+    <br>
+    <br>
+
+    <div class="page2-container">
+        <div class="steps1">
+            <div class="active-line"></div>
+            <div class="circle1">1</div>
+            <div class="circle1">2</div>
+            <div class="circle1">3</div>
+            <div class="circle1">4</div>
+        </div>
+    </div>
+
+    <br>
+    <div class="page2-box">
+        <h2>Address Details</h2>
+        <label>District</label>
+        <div class="dropdown-box">
+            <input type="text" id="district" placeholder="Select District" readonly>
+            <i class="fa-solid fa-chevron-down" onclick="toggle('districtOptions')"></i>
+            <div class="options2" id="districtOptions">
+                <div onclick="selectOption('district','Thoothukudi','taluk')">Thoothukudi</div>
+                <div onclick="selectOption('district','Thirunelveli','taluk')">Thirunelveli</div>
+                <div onclick="selectOption('district','Maduari','taluk')">Madurai</div>
+                <div onclick="selectOption('district','Karoor','taluk')">Karoor</div>
+            </div>
+        </div>
+<br>
+        <label>Taluk</label>
+        <div class="dropdown-box">
+            <input type="text" id="taluk" placeholder="Select Taluk" readonly disabled>
+            <i class="fa-solid fa-chevron-down" onclick="toggle('talukOptions')"></i>
+            <div class="options2" id="talukOptions">
+                <div onclick="selectOption('taluk','Ettayapuram','village')">Ettayapuram</div>
+                <div onclick="selectOption('taluk','Vilathikulam','village')">Vilathikulam</div>
+                <div onclick="selectOption('taluk','Kovilpatti','village')">Kovilpati</div>
+            </div>
+        </div>
+<br>
+        <label>Village</label>
+        <div class="dropdown-box">
+            <input type="text" id="village" placeholder="Select Village" readonly disabled>
+            <i class="fa-solid fa-chevron-down" onclick="toggle('villageOptions')"></i>
+            <div class="options2" id="villageOptions">
+                <div onclick="selectOption('village','Masarpatti','address')">Masarpatti</div>
+                <div onclick="selectOption('village','Melakaranthai','address')">Melakaranthai</div>
+                <div onclick="selectOption('village','Kelakaranthai','address')">Kelakaranthai</div>
+            </div>
+        </div>
+<br>
+        <label>Full Address</label>
+        <textarea id="address" disabled></textarea>
+<br>
+        <label>Pincode</label>
+        <input type="text" id="pincode" disabled>
+
+        <div class="button-group">
+            <a href="previouspage.html" class="prev-btn">Previous</a>
+            <a href="page3.html" id="nextBtns" class="next-btns">Next</a>
+        </div>
+
+    </div>
+    <br>
+    <br>
+    <footer class="footer">
+        <div class="foot-container">
+            <div class="foot-item">
+                <h3>Terms of Service</h3>
+            </div>
+            <div class="foot-item">
+                <h3>Privacy Policy</h3>
+            </div>
+            <div class="foot-item">
+                <h3>Accessibility</h3>
+            </div>
+        </div>
+
+        <div class="foot-bottom">
+            <p>© 2024 Ration Card Services. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script/script.js"></script>
+    <script>
+
+        function toggle(id) {
+            let box = document.getElementById(id);
+            box.style.display = box.style.display === "block" ? "none" : "block";
+        }
+
+        function selectOption(fieldId, value, nextField) {
+            document.getElementById(fieldId).value = value;
+            document.getElementById(fieldId + "Options").style.display = "none";
+
+            if (nextField) {
+                document.getElementById(nextField).disabled = false;
+            }
+        }
+
+        /* Autofill + Activate */
+
+        document.getElementById("address").addEventListener("focus", function () {
+            if (this.value === "") {
+                this.value = "1/205,masarpatti,massarpatti(po),Ettayapuram(tk),thoothukudi(dist),pincode-626202";
+            }
+            document.getElementById("pincode").disabled = false;
+        });
+
+        document.getElementById("pincode").addEventListener("focus", function () {
+            if (this.value === "") {
+                this.value = "626202";
+            }
+            document.getElementById("nextBtns").classList.add("active");
+        });
+
+    </script>
+</body>
+
+</html>

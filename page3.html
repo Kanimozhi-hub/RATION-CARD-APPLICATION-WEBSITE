@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RATION CARD APPLICATION</title>
+    <link rel="stylesheet" href="css/ration.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Dokdo&family=Inika:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Italiana&family=Itim&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Momo+Signature&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Satisfy&family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="nav-logo">
+            <a href="index.html">G-E-P<span class="logospan">ORTAL</span></a>
+        </div>
+        <div class="navbar">
+            <ul>
+                <li><a href="index.html" class="nav-item">Home</a></li>
+                <li><a href="about.html" class="nav-item">About</a></li>
+                <li><a href="contact.html" class="nav-item">Contact</a></li>
+
+                <a href="login.html" class="navlogin">Login</a>
+
+            </ul>
+        </div>
+    </header>
+    <br>
+    <br>
+    <div class="page3-container">
+        <div class="steps3">
+            <div class="circle3 active">1</div>
+            <div class="circle3 active">2</div>
+            <div class="circle3 active">3</div>
+            <div class="circle3">4</div>
+        </div>
+    </div>
+
+    <br>
+
+    <div class="page3-box">
+        <h2>Family Details</h2>
+        <p style="color: gray;">Please provide details of all family members to br included in the ration card.</p>
+        <br>
+        <h3>Add Family Member</h3>
+        <!-- Relationship Dropdown -->
+        <div class="dropdown-box3">
+            <input type="text" id="relationship" placeholder="Select Relationship" readonly>
+            <i class="fa-solid fa-chevron-down" onclick="toggleOptions()"></i>
+
+            <div class="options3" id="relationOptions">
+                <div onclick="selectRelation('Wife')">Wife</div>
+                <div onclick="selectRelation('Husband')">Husband</div>
+
+            </div>
+        </div>
+
+        <!-- Age -->
+        <input type="text" id="age" placeholder="Age" disabled>
+
+        <!-- Aadhar -->
+        <input type="text" id="aadharc" placeholder="Aadhar Number" disabled>
+
+        <div class="add-member">
+            <a href="page1.html">Add Member</a>
+        </div>
+        <br>
+        <div class="members">
+            <h3>Family Members</h3>
+
+            <table>
+                <tr>
+                    <th>Relationship</th>
+                    <th>Age</th>
+                    <th>Aadhaar Number</th>
+                </tr>
+                <tr>
+                    <td>Spouse</td>
+                    <td>32</td>
+                    <td>xxxx-xxxx-1234</td>
+                </tr>
+                <tr>
+                    <td>Child</td>
+                    <td>10</td>
+                    <td>xxxx-xxxx-5678</td>
+                </tr>
+                <tr>
+                    <td>Child</td>
+                    <td>10</td>
+                    <td>xxxx-xxxx-5678</td>
+                </tr>
+            </table>
+        </div>
+
+        <br><br>
+        <div class="button-group3">
+            <a href="page2.html" class="prev-btn3">Previous</a>
+            <a href="page4.html" id="nextBtnss" class="next-btn3">Next</a>
+        </div>
+
+    </div>
+    <br>
+    <br>
+    <footer class="footer">
+        <div class="foot-container">
+            <div class="foot-item">
+                <h3>Terms of Service</h3>
+            </div>
+            <div class="foot-item">
+                <h3>Privacy Policy</h3>
+            </div>
+            <div class="foot-item">
+                <h3>Accessibility</h3>
+            </div>
+        </div>
+
+        <div class="foot-bottom">
+            <p>© 2024 Ration Card Services. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script/script.js"></script>
+    <script>
+
+        let relationInput = document.getElementById("relationship");
+        let options = document.getElementById("relationOptions");
+        let age = document.getElementById("age");
+        let aadharc = document.getElementById("aadharc");
+        let nextBtns = document.getElementById("nextBtnss");
+
+        /* Toggle Dropdown */
+        function toggleOptions() {
+            options.style.display =
+                options.style.display === "block" ? "none" : "block";
+        }
+
+        /* Select Relationship */
+        function selectRelation(value) {
+            relationInput.value = value;
+            options.style.display = "none";
+            age.disabled = false;  // Activate Age
+        }
+
+        /* Age Autofill + Activate Aadhar */
+        age.addEventListener("focus", function () {
+            if (age.value === "") {
+                age.value = "25";
+            }
+            aadharc.disabled = false;
+        });
+
+        /* Aadhar Autofill + Enable Next */
+        aadharc.addEventListener("focus", function () {
+            if (aadharc.value === "") {
+                aadharc.value = "6352 8548 6936";
+            }
+            nextBtns.classList.add("active");
+        });
+
+    </script>
+</body>
+
+</html>
